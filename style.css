@@ -1,0 +1,97 @@
+:root{
+    --background-color: rgb(35, 35, 173);
+}
+
+html, body {
+    height: 100%;
+    width: 100%;
+}
+
+
+
+#user-level, .user-point{
+    color: white;
+    text-align: center;
+    text-transform: uppercase;
+    background: rgba(1, 27, 6, 0.25);
+    padding: 5px 10px;
+    border-radius: 100px;
+    font-size: 12px;
+    font-weight: bold;
+    white-space: nowrap;
+
+}
+
+.card {
+    width: 450px;
+    height: 250px;
+    background: linear-gradient(#f8f8f8, #fff);
+    overflow: hidden;
+    box-shadow: 0 8px 16px -8px gray;
+    border-radius: 6px;
+    position: relative;
+}
+
+
+.card .left-info {
+    float: left;
+    width: 150px;
+    height: 100%;
+    background-color: var(--background-color);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.card .left-info img {
+    height: 100px;
+    width: auto;
+}
+
+.card .right-info {
+    width: calc(100% - 150px);
+    height: 100%;
+    float: right;
+}
+
+.card .right-info header h1 {
+    text-align: center;
+}
+
+.card .right-info .linkedin-link {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+}
+
+
+#user-description {
+    padding: 0 10px;
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 13px;
+}
+
+.fa-linkedin-square {
+    font-size: 36px;
+} 
+
+.fa-linkedin-square:hover {
+    color: red;
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 80%;
+    margin: auto;
+    gap: 20px;
+    }
+
+.plus-minus-button {
+    padding: 12px;
+    display: inline-flex;
+    border-radius: 8px;
+}

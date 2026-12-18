@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>User Card Project v2.0</title>
+        <!-- 1. External Icon Library (Font Awesome) FIRST -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+        <!-- 2. Internal stylesheet must be last so it can override external styles -->
+        <link rel="stylesheet" href="style.css">
+    </head>
+  <body>
+    <div class="dropdown">
+        <select id="sortBy" onchange="sortUsers()">
+            <option value="" selected disabled>Select to sort</option>
+            <option value="_level">Level</option>
+            <option value="_name">Name</option>
+            <option value="_points">Points</option>
+        </select>
+    </div>
+
+    <section class="container" id="card-container">
+
+    </section>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
